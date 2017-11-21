@@ -57,28 +57,3 @@
 * `server_id` references `servers`
 * `member_id` references `users`
 * index on `[:server_id, :member_id], unique: true`
-
-## `server_channels`
-| column name  | data type | details                                |
-|--------------|-----------|----------------------------------------|
-| `id`         | integer   | not null, primary key                  |
-| `server_id`  | integer   | not null, indexed, foreign key         |
-| `channel_id` | integer   | not null, indexed, unique, foreign key |
-| `created_at` | datetime  | not null                               |
-| `updated_at` | datetime  | not null                               |
-
-* `server_id` references `servers`
-* `channel_id` references `channels`
-
-## `channel_messages`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `channel_id` | integer   | not null, indexed, foreign key |
-| `message_id` | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-* `channel_id` references `channels`
-* `message_id` references `messages`
-* index on `[:channel_id, :message_id], unique: true`
