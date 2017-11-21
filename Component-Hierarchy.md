@@ -6,7 +6,7 @@
 
 ## Messages
 * `MessageIndexContainer` + `MessageIndex`
-  * Route: `/channels`
+  * Route: `/channels/:serverId/:channelId`
   * State: `messages`, `channels`, `users`
   * Components:
     * `MessageIndexItem`
