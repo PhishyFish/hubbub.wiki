@@ -25,7 +25,7 @@
   * Components:
     * `ServerIndexItem`
       * State: `servers[:id]`, `users[:id]`
-* `ChannelsIndexContiner` + `ChannelsIndex`
+* `ChannelIndexContainer` + `ChannelIndex`
   * Route: `/channels/:serverid/:channelId`
   * State: `channels`
     * Components:
