@@ -1,8 +1,9 @@
 # React Component Hierarchy
 
 ## Functional Component Hierarchy
-* `App`
-  * `Main`
+* `Root`
+  * `App`
+    * `Main`
 
 ## Messages
 * `MessageIndexContainer` + `MessageIndex`
