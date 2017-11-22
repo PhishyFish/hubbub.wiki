@@ -8,26 +8,26 @@ Hubbub is a live chat application based on Discord, offering multi-server and mu
 
 ### 3. Hosting on Heroku
 
-### 4. Servers
-* Users can view list of joined servers, as well as create, join, and leave servers
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-
-### 5. Channels
-* Users can create and toggle between channels, which separate threads within the server
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-
-### 6. Direct Messages
+### 4. Direct Messages
 * Users can create and view direct message threads between each other or a group
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 7. Live Chat
+### 5. Live Chat
 * Users can send, receive, edit, and delete messages in real time
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 6. Channels
+* Users can create and toggle between channels, which separate threads within the server
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 7. Servers
+* Users can view list of joined servers, as well as create, join, and leave servers
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
