@@ -51,6 +51,8 @@
 | `created_at`       | datetime  | not null                           |
 | `updated_at`       | datetime  | not null                           |
 
+* polymorphic
+* `author_id` references `users`
 * index on `[:messageable_type, :messageable_id]`
 
 ## `server_members`
