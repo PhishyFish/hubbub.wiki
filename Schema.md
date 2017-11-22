@@ -32,18 +32,26 @@
 
 * `server_id` references `servers`
 
-## `messages`
-| column name  | data type | details                            |
-|--------------|-----------|------------------------------------|
-| `id`         | integer   | not null, primary key              |
-| `body`       | text      | not null                           |
-| `author_id`  | integer   | not null, indexed, foreign key     |
-| `channel_id` | integer   | not null, indexed, foreign key     |
-| `created_at` | datetime  | not null                           |
-| `updated_at` | datetime  | not null                           |
+## `direct_messages`
+| column name     | data type | details                            |
+|-----------------|-----------|------------------------------------|
+| `id`            | integer   | not null, primary key              |
+| `name`          | string    | not null, indexed                  |
+| `created_at`    | datetime  | not null                           |
+| `updated_at`    | datetime  | not null                           |
 
-* `author_id` references `users`
-* `channel_id` references `channels`
+## `messages`
+| column name        | data type | details                            |
+|--------------------|-----------|------------------------------------|
+| `id`               | integer   | not null, primary key              |
+| `body`             | text      | not null                           |
+| `author_id`        | integer   | not null, indexed, foreign key     |
+| `messageable_id`   | integer   | not null, foreign key              |
+| `messageable_type` | string    | not null                           |
+| `created_at`       | datetime  | not null                           |
+| `updated_at`       | datetime  | not null                           |
+
+* index on `[:messageable_type, :messageable_id]`
 
 ## `server_members`
 | column name  | data type | details                        |
@@ -57,3 +65,16 @@
 * `server_id` references `servers`
 * `member_id` references `users`
 * index on `[:server_id, :member_id], unique: true`
+
+## `direct_message_members`
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `direct_message_id`  | integer   | not null, indexed, foreign key |
+| `member_id`          | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
+* `direct_message_id` references `direct_messages`
+* `member_id` references `users`
+* index on `[:direct_message_id, :member_id], unique: true`
