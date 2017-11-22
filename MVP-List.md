@@ -21,7 +21,7 @@ Hubbub is a live chat application based on Discord, offering multi-server and mu
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 6. Direct Messages
-* Users can create, view, and leave direct message threads between individuals or multiple people
+* Users can create and view direct message threads between each other or a group
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
