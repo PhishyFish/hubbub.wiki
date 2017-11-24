@@ -2,7 +2,7 @@ Welcome to the Hubbub wiki!
 
 # Hubbub Design Documents
 
-[Hubbub Live](#)
+[Hubbub Live](https://hubbub-chat.herokuapp.com/)
 
 * [MVP List](mvp-list)
 * [Wireframes](wireframes)
