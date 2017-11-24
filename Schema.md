@@ -57,6 +57,7 @@
 ## `server_members`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
 | `server_id`  | integer   | not null, indexed, foreign key |
 | `channel_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
@@ -69,6 +70,7 @@
 ## `direct_message_members`
 | column name          | data type | details                        |
 |----------------------|-----------|--------------------------------|
+| `id`                 | integer   | not null, primary key          |
 | `direct_message_id`  | integer   | not null, indexed, foreign key |
 | `member_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
