@@ -17,8 +17,11 @@
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null, indexed     |
 | `img_url`    | string    |                       |
+| `owner_id`   | integer   | not null, indexed     |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
+
+* owner_id references `users`
 
 ## `channels`
 | column name  | data type | details                            |
