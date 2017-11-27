@@ -21,7 +21,7 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-* owner_id references `users`
+* `owner_id` references `users`
 
 ## `channels`
 | column name  | data type | details                            |
